@@ -6,7 +6,6 @@ Web developer from the Netherlands. I build fast, clean websites and web apps, a
 
 | Project | What it does | Built with |
 |---|---|---|
-| [study.bmiqie.nl](https://study.bmiqie.nl) | Learning platform for exam prep: a step-by-step learning path, accounts, friends and a leaderboard. | React, Vite, Tailwind, Supabase |
 | [Mack Bor Atelier](https://mack-bor-atelier.mack-bor-atelier.workers.dev) | Portfolio and webshop for a textile artist, with a CMS for products and online payments. | React, Sanity, Mollie, Cloudflare |
 
 ### Tools
