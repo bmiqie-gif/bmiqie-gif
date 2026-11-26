@@ -14,7 +14,6 @@ Web developer from the Netherlands. I build fast, clean websites and web apps, a
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,vite,tailwind,js,html,css,supabase,vercel,cloudflare,python,cpp,git" />
-  <img src="flstudio.png" height="48" alt="FL Studio" />
 </p>
 
 ### Currently
